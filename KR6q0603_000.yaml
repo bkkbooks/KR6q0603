@@ -1,8 +1,8 @@
 canonical_identifier: bkk:krp/KR6q0603/l/v1/juan/0
 seq: 0
 front:
-  text: 天隱禪師語錄目錄秉一卷第一上堂示眾卷第二示眾卷第三示眾卷第四示眾卷第五示眾卷第六示眾小叅卷第七小叅卷第八舉古卷第九舉古拈古徵古卷第十別古代古普說卷第十一復問或問卷第十二或問書問卷第十三法語法偈卷第十四法偈卷第十五機緣卷第十六機緣卷第十七頌古卷第十八頌古詩卷第十九詩卷第二十讚自讚佛事傳跋天隱禪師語錄目錄終
-  hash: sha256:edac416e5414d93305df0ba9953e77aabf3a78b0d275e92be7b8cd2229778025
+  text: 天隱禪師語録目録秉一卷第一上堂示衆卷第二示衆卷第三示衆卷第四示衆卷第五示衆卷第六示衆小參卷第七小參卷第八舉古卷第九舉古拈古徵古卷第十別古代古普説卷第十一復問或問卷第十二或問書問卷第十三法語法偈卷第十四法偈卷第十五機緣卷第十六機緣卷第十七頌古卷第十八頌古詩卷第十九詩卷第二十讚自讚佛事傳跋天隱禪師語録目録終
+  hash: sha256:b6d0e7000e2facf21f80f464fd7a2cebab581bc802993271420438d7e547aa3b
   markers:
   - {type: 其他, offset: 0, content: 目錄, id: KR6q0603_L_000-mulu-1, level: '1'}
 body:
@@ -16,4 +16,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/L/L154/L154n1639.xml
     old_id: L154n1639
-hash: sha256:d731ca441fd8189580eb2c18a3657088c0fc94518f5b923861bbdd56361e6dc0
+hash: sha256:5937d395a556cfa002efd8cdbeafbc4d1296d27da42523bec0d17db1433394d2
